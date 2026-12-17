@@ -1,0 +1,389 @@
+{
+  "name": "MyRobotArm",
+  "modelScale": 0.001,
+  "floorMargin": 0.01,
+  "joints": [
+    {
+      "name": "Основа",
+      "theta": 0,
+      "d": 0.0919,
+      "a": -0.0241,
+      "alpha": 90,
+      "sign": 1,
+      "min": -180,
+      "max": 180
+    },
+    {
+      "name": "Рамо",
+      "theta": 90,
+      "d": 0.015,
+      "a": 0.1165,
+      "alpha": 0,
+      "sign": -1,
+      "min": -90,
+      "max": 90
+    },
+    {
+      "name": "Лактот",
+      "theta": 90,
+      "d": 0.0,
+      "a": 0.0,
+      "alpha": 90,
+      "sign": -1,
+      "min": -120,
+      "max": 120
+    },
+    {
+      "name": "Зглоб 1",
+      "theta": 0,
+      "d": 0.1215,
+      "a": 0.0,
+      "alpha": -90,
+      "sign": 1,
+      "min": -180,
+      "max": 180
+    },
+    {
+      "name": "Зглоб 2",
+      "theta": 0,
+      "d": 0.0,
+      "a": 0.0,
+      "alpha": 90,
+      "sign": -1,
+      "min": -90,
+      "max": 90
+    },
+    {
+      "name": "Зглоб 3 (фиксиран)",
+      "theta": 180,
+      "d": 0.102,
+      "a": 0.0,
+      "alpha": 0,
+      "sign": 1,
+      "min": 0,
+      "max": 0,
+      "fixed": true
+    }
+  ],
+  "parts": {
+    "base_link.stl": {
+      "frame": 0,
+      "color": "#FFC243",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "pos": [
+        0,
+        -0.018,
+        0.0305
+      ],
+      "rot": [
+        90,
+        0,
+        180
+      ],
+      "order": "ZYX"
+    },
+    "base_link_upper.stl": {
+      "frame": 1,
+      "color": "#EFE1F7",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "pos": [
+        -0.0119,
+        0.011,
+        0.02
+      ],
+      "rot": [
+        -90,
+        0,
+        -135
+      ],
+      "order": "ZYX"
+    },
+    "arm_link_1.stl": {
+      "frame": 2,
+      "color": "#C9A9D9",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "pos": [
+        -0.135,
+        0,
+        -0.02
+      ],
+      "rot": [
+        -90,
+        0,
+        -90
+      ],
+      "order": "ZYX"
+    },
+    "arm_link_2.stl": {
+      "frame": 3,
+      "color": "#EFE1F7",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "pos": [
+        0,
+        0.005,
+        0.0896
+      ],
+      "rot": [
+        180,
+        0,
+        0
+      ],
+      "order": "ZYX"
+    },
+    "arm_link_3.stl": {
+      "frame": 4,
+      "color": "#AA7EC2",
+      "center": false,
+      "alignLong": null,
+      "scale": 0.99,
+      "pos": [
+        0,
+        0,
+        -0.005
+      ],
+      "rot": [
+        180,
+        -179,
+        180
+      ],
+      "order": "ZYX"
+    },
+    "gripper_base.stl": {
+      "frame": 6,
+      "color": "#72368F",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "pos": [
+        0.005,
+        0,
+        -0.07
+      ],
+      "rot": [
+        -89,
+        -1,
+        -91
+      ],
+      "order": "ZYX"
+    },
+    "gripper_sleeve.stl": {
+      "frame": 6,
+      "color": "#cbd5e1",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "pos": [
+        0.015,
+        0.015,
+        -0.065
+      ],
+      "rot": [
+        81,
+        -90,
+        -90
+      ],
+      "order": "ZYX"
+    },
+    "gripper_link.stl": {
+      "frame": 6,
+      "color": "#FF9100",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "pos": [
+        0,
+        -0.015,
+        -0.035
+      ],
+      "rot": [
+        -88,
+        -46,
+        -89
+      ],
+      "order": "ZYX"
+    },
+    "gripper_gear_left.stl": {
+      "frame": 6,
+      "color": "#FA8B01",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "pos": [
+        0.01,
+        -0.02,
+        -0.055
+      ],
+      "rot": [
+        -91,
+        -42,
+        -89
+      ],
+      "order": "ZYX"
+    },
+    "gripper_gear_right.stl": {
+      "frame": 6,
+      "color": "#FA8B01",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "pos": [
+        0.015,
+        0.025,
+        -0.055
+      ],
+      "rot": [
+        89,
+        -139,
+        -91
+      ],
+      "order": "ZYX"
+    },
+    "gripper_part_left.stl": {
+      "frame": 6,
+      "color": "#FFC880",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "pos": [
+        0.01,
+        -0.02,
+        -0.05
+      ],
+      "rot": [
+        90,
+        -112,
+        -90
+      ],
+      "order": "ZYX"
+    },
+    "gripper_part_right.stl": {
+      "frame": 6,
+      "color": "#FFC880",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "pos": [
+        0.0045,
+        0.025,
+        -0.05
+      ],
+      "rot": [
+        -90.0,
+        -68.0,
+        -90.0
+      ],
+      "order": "ZYX"
+    },
+    "gripper_link_2": {
+      "frame": 6,
+      "color": "#FF9100",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "order": "ZYX",
+      "file": "gripper_link.stl",
+      "pos": [
+        0.01,
+        -0.015,
+        -0.035
+      ],
+      "rot": [
+        -88,
+        -46,
+        -89
+      ]
+    },
+    "gripper_link_3": {
+      "frame": 6,
+      "color": "#FF9100",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "order": "ZYX",
+      "file": "gripper_link.stl",
+      "pos": [
+        0,
+        0.02,
+        -0.035
+      ],
+      "rot": [
+        88,
+        -46,
+        89
+      ]
+    },
+    "gripper_link_4": {
+      "frame": 6,
+      "color": "#FF9100",
+      "center": false,
+      "alignLong": null,
+      "scale": 1,
+      "order": "ZYX",
+      "file": "gripper_link.stl",
+      "pos": [
+        0.01,
+        0.02,
+        -0.035
+      ],
+      "rot": [
+        88,
+        -46,
+        89
+      ]
+    }
+  },
+  "gripper": {
+    "default": 50,
+    "range": 25,
+    "gearPivot": [
+      -0.0135,
+      0.0028,
+      0.002
+    ],
+    "gearLever": [
+      0.0188,
+      -0.0004,
+      0.002
+    ],
+    "linkEnds": [
+      [
+        0.0158,
+        0,
+        0.00175
+      ],
+      [
+        -0.0151,
+        0,
+        0.00175
+      ]
+    ],
+    "sides": [
+      {
+        "sign": 1,
+        "gear": "gripper_gear_left.stl",
+        "finger": "gripper_part_left.stl",
+        "links": [
+          "gripper_link.stl",
+          "gripper_link_2"
+        ]
+      },
+      {
+        "sign": -1,
+        "gear": "gripper_gear_right.stl",
+        "finger": "gripper_part_right.stl",
+        "links": [
+          "gripper_link_3",
+          "gripper_link_4"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,277 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #11151c;
+  color: #e2e8f0;
+}
+
+#app {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#scene {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100%;
+  display: block;
+  outline: none;
+}
+
+#panel {
+  flex: 0 0 320px;
+  width: 320px;
+  max-width: 40vw;
+  height: 100vh;
+  background: #1a1f2b;
+  padding: 10px 12px;
+  overflow-y: auto;
+  box-shadow: -2px 0 10px rgba(0, 0, 0, 0.45);
+  border-left: 1px solid #2e3748;
+  z-index: 10;
+}
+
+h2 {
+  font-size: 12px;
+  margin: 10px 0 6px 0;
+  color: #EFE1F7;
+  border-bottom: 1px solid #2e3748;
+  padding-bottom: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+h2:first-child {
+  margin-top: 0;
+}
+
+.slider-row {
+  margin-bottom: 5px;
+}
+
+.slider-row label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  margin-bottom: 1px;
+}
+
+.slider-row input {
+  width: 100%;
+  height: 14px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.data-box {
+  background: #0f131a;
+  padding: 6px 8px;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 11px;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+
+.ik-group {
+  margin-bottom: 6px;
+  background: #0f131a;
+  padding: 6px 8px;
+  border-radius: 4px;
+}
+
+.ik-group label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  margin-bottom: 3px;
+  align-items: center;
+}
+
+.ik-group label:last-child {
+  margin-bottom: 0;
+}
+
+.ik-group input[type="range"] {
+  flex: 1 1 auto;
+  height: 14px;
+  margin: 0 8px;
+  cursor: pointer;
+}
+
+.ik-group span {
+  width: 38px;
+  text-align: right;
+  font-family: monospace;
+  font-size: 11px;
+}
+
+.ik-controls {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.ik-controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.ik-buttons {
+  display: flex;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+button {
+  flex: 1 1 0;
+  padding: 6px 6px;
+  background: #9067a6;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #5e3b71;
+}
+
+button#ik-reset {
+  background: #ef4469;
+}
+
+button#ik-reset:hover {
+  background: #9b2942;
+}
+
+button#ik-export {
+  background: #d28e05;
+}
+
+button#ik-export:hover {
+  background: #8d6006;
+}
+
+#ik-status {
+  margin-top: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  min-height: 14px;
+}
+
+#ik-solutions {
+  margin-top: 4px;
+  font-size: 11px;
+  font-family: monospace;
+}
+
+#jacobian {
+  background: #0f131a;
+  padding: 6px;
+  border-radius: 4px;
+  font-size: 10px;
+  line-height: 1.25;
+  color: #2dd4bf;
+  overflow-x: auto;
+  margin: 0;
+}
+#sing-info {
+  margin-top: 4px;
+  font-size: 11px;
+  min-height: 14px;
+}
+
+.sol-btn {
+  display: block;
+  width: 100%;
+  margin-top: 3px;
+  text-align: left;
+  font-family: monospace;
+  font-weight: 400;
+  background: #334155;
+}
+
+.sol-btn:hover {
+  background: #475569;
+}
+
+details {
+  margin-top: 10px;
+  font-size: 11px;
+}
+
+summary {
+  cursor: pointer;
+  color: #60a5fa;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.cal-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0;
+  font-size: 11px;
+}
+
+.cal-row input[type="range"] {
+  flex: 1 1 auto;
+  height: 14px;
+  margin: 0;
+}
+
+.cal-row select {
+  flex: 1 1 auto;
+  background: #0f131a;
+  color: #e2e8f0;
+  border: 1px solid #2e3748;
+  border-radius: 4px;
+  padding: 2px;
+}
+
+.cal-row span {
+  width: 42px;
+  text-align: right;
+  font-family: monospace;
+}
+
+.cal-size {
+  font-size: 10px;
+  color: #94a3b8;
+  font-family: monospace;
+}
+
+#cal-out {
+  width: 100%;
+  margin-top: 6px;
+  background: #0f131a;
+  color: #cbd5e1;
+  border: 1px solid #2e3748;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 10px;
+}
+
+input[type="range"] {
+  accent-color: #9067a6;   
+}
+.cal-row input[type="range"]    { accent-color: #FFC243; }

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Robot Arm Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+
+    <aside id="panel">
+      <h2>Контрола на зглобови</h2>
+      <div id="jointSliders"></div>
+      <div class="slider-row">
+        <label>Клешти (затворено ↔ отворено) <span class="val" id="grip-val">50%</span></label>
+        <input type="range" id="grip" min="0" max="100" step="1" value="50">
+      </div>
+      <div class="ik-controls">
+        <label><input type="checkbox" id="show-axes" checked> Координатни системи</label>
+        <label><input type="checkbox" id="floor-guard" checked> Заштита од под</label>
+      </div>
+
+      <h2>Податоци</h2>
+      <div class="data-box">
+        <div>Агли (°): <span id="data-q">0, 0, 0, 0, 0, 0</span></div>
+        <div>Позиција: <span id="data-pos">0.000, 0.000, 0.000</span></div>
+        <div>Ориентација (R,P,Y°): <span id="data-ori">0.0, 0.0, 0.0</span></div>
+      </div>
+
+      <h2>Инверзна кинематика</h2>
+      <div class="ik-group">
+        <label>X: <input id="ik-x" type="range" min="-0.35" max="0.35" step="0.005" value="0.15"><span id="ik-x-v">0.150</span></label>
+        <label>Y: <input id="ik-y" type="range" min="-0.35" max="0.35" step="0.005" value="0.0"><span id="ik-y-v">0.000</span></label>
+        <label>Z: <input id="ik-z" type="range" min="0.0" max="0.6" step="0.005" value="0.25"><span id="ik-z-v">0.250</span></label>
+      </div>
+      <div class="ik-group">
+        <label>Roll: <input id="ik-r" type="range" min="-180" max="180" step="1" value="0"><span id="ik-r-v">0</span></label>
+        <label>Pitch: <input id="ik-p" type="range" min="-180" max="180" step="1" value="0"><span id="ik-p-v">0</span></label>
+        <label>Yaw: <input id="ik-yaw" type="range" min="-180" max="180" step="1" value="0"><span id="ik-yaw-v">0</span></label>
+      </div>
+
+      <div class="ik-controls">
+        <label><input type="checkbox" id="ik-pos-only" checked> Само позиција</label>
+        <label><input type="checkbox" id="ik-show-workspace"> Прикажи workspace</label>
+      </div>
+
+      <div class="ik-buttons">
+        <button id="ik-solve" type="button">Пресметај</button>
+        <button id="ik-reset" type="button">Ресетирај</button>
+        <button id="ik-export" type="button">Експорт CSV</button>
+      </div>
+
+      <div id="ik-status"></div>
+      <div id="ik-solutions"></div>
+
+      <h2>Јакобијан и сингуларитети</h2>
+      <pre id="jacobian"></pre>
+      <div id="sing-info"></div>
+
+      <details id="calib">
+        <summary>Калибрација на STL делови</summary>
+        <div id="calib-body"></div>
+      </details>
+    </aside>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
